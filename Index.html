@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="AthleticFrames by Alexandra — Sports and football photography. Capturing the moments beyond the game.">
+
+<title>AthleticFrames by Alexandra | Sports Photography</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --bg: #f8f7f4;
+  --black: #171717;
+  --gray: #77736e;
+  --line: #dedbd5;
+  --accent: #a38a62;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--bg);
+  color: var(--black);
+  font-family: 'DM Sans', sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  width: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.container {
+  width: min(1400px, 90%);
+  margin: auto;
+}
+
+/* NAVIGATION */
+
+nav {
+  height: 85px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--line);
+}
+
+.logo {
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.logo span {
+  font-family: 'Playfair Display', serif;
+  font-weight: 500;
+  font-style: italic;
+}
+
+.nav-links {
+  display: flex;
+  gap: 35px;
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.nav-links a:hover { color: var(--accent); }
+
+/* HERO */
+
+.hero {
+  padding: 100px 0 55px;
+}
+
+.eyebrow {
+  font-size: 11px;
+  letter-spacing: 4px;
+  color: var(--gray);
+  text-transform: uppercase;
+  margin-bottom: 25px;
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(48px, 8vw, 110px);
+  font-weight: 500;
+  line-height: 1.05;
+  letter-spacing: -3px;
+  max-width: 1000px;
+}
+
+.hero h1 em {
+  color: var(--accent);
+  font-weight: 500;
+}
+
+.hero-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  margin-top: 40px;
+  gap: 25px;
+}
+
+.hero-bottom p {
+  color: var(--gray);
+  max-width: 400px;
+  line-height: 1.8;
+  font-size: 14px;
+}
+
+.hero-bottom a {
+  font-size: 11px;
+  letter-spacing: 2px;
+  border-bottom: 1px solid var(--black);
+  padding-bottom: 8px;
+  text-transform: uppercase;
+}
+
+/* HERO IMAGE */
+
+.hero-image {
+  margin-top: 55px;
+  height: min(650px, 60vw);
+  min-height: 300px;
+  overflow: hidden;
+}
+
+.hero-image img {
+  height: 100%;
+  transition: transform 1s;
+}
+
+.hero-image:hover img {
+  transform: scale(1.025);
+}
+
+/* SECTIONS */
+
+section {
+  padding: 110px 0;
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  margin-bottom: 45px;
+  gap: 20px;
+}
+
+.section-heading h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(38px, 5vw, 65px);
+  font-weight: 500;
+}
+
+.section-heading p {
+  font-size: 12px;
+  color: var(--gray);
+  letter-spacing: 1px;
+}
+
+/* GALLERY */
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 45px 25px;
+}
+
+.photo {
+  overflow: hidden;
+  background: #e8e5df;
+}
+
+.photo img {
+  aspect-ratio: 4 / 3;
+  transition: transform .7s;
+}
+
+.photo:hover img {
+  transform: scale(1.04);
+}
+
+.photo-info {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 15px;
+}
+
+.photo-info h3 {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.photo-info span {
+  color: var(--gray);
+  font-size: 11px;
+}
+
+/* FEATURE */
+
+.feature {
+  background: #eeece7;
+  padding: 100px 0;
+}
+
+.feature-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 70px;
+  align-items: center;
+}
+
+.feature-image img {
+  aspect-ratio: 4 / 5;
+}
+
+.feature-text h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(42px, 5vw, 70px);
+  font-weight: 500;
+  line-height: 1.1;
+  margin-bottom: 30px;
+}
+
+.feature-text p {
+  color: var(--gray);
+  line-height: 2;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+/* ABOUT */
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+}
+
+.about-grid h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(40px, 5vw, 65px);
+  font-weight: 500;
+}
+
+.about-grid p {
+  color: var(--gray);
+  font-size: 15px;
+  line-height: 2;
+  margin-bottom: 20px;
+}
+
+/* QUOTE */
+
+.quote {
+  text-align: center;
+  padding: 100px 10%;
+  background: #171717;
+  color: white;
+}
+
+.quote p {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(30px, 5vw, 58px);
+  line-height: 1.3;
+}
+
+.quote span {
+  display: block;
+  margin-top: 25px;
+  color: #b6a48b;
+  font-size: 10px;
+  letter-spacing: 4px;
+}
+
+/* CONTACT */
+
+.contact {
+  text-align: center;
+}
+
+.contact h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(45px, 7vw, 85px);
+  font-weight: 500;
+  margin-bottom: 25px;
+}
+
+.contact p {
+  color: var(--gray);
+  line-height: 2;
+  margin-bottom: 35px;
+}
+
+.contact-button {
+  display: inline-block;
+  background: var(--black);
+  color: white;
+  padding: 18px 35px;
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  transition: .3s;
+}
+
+.contact-button:hover {
+  background: var(--accent);
+}
+
+/* FOOTER */
+
+footer {
+  border-top: 1px solid var(--line);
+  padding: 35px 0;
+  display: flex;
+  justify-content: space-between;
+  color: var(--gray);
+  font-size: 11px;
+  letter-spacing: 1px;
+  gap: 20px;
+}
+
+/* MOBILE */
+
+@media(max-width: 700px) {
+  nav {
+    height: auto;
+    padding: 22px 0;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .nav-links {
+    gap: 17px;
+    flex-wrap: wrap;
+    font-size: 9px;
+  }
+
+  .hero { padding-top: 65px; }
+
+  .hero-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .hero-image {
+    height: 400px;
+  }
+
+  section { padding: 75px 0; }
+
+  .gallery {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .feature-content,
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .feature { padding: 65px 0; }
+
+  footer {
+    flex-direction: column;
+    line-height: 2;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<nav>
+  <a href="#" class="logo">ATHLETIC<span>FRAMES</span></a>
+
+  <div class="nav-links">
+    <a href="#home">Home</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<header class="hero" id="home">
+  <p class="eyebrow">Sports Photography · By Alexandra</p>
+
+  <h1>
+    Beyond the game.<br>
+    Beyond the <em>frame.</em>
+  </h1>
+
+  <div class="hero-bottom">
+    <p>
+      Capturing the passion, intensity and unforgettable
+      moments of football through my lens.
+    </p>
+
+    <a href="#gallery">Explore my work ↓</a>
+  </div>
+</header>
+
+<div class="hero-image">
+  <img
+    src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=1800"
+    alt="Football stadium">
+</div>
+
+<section id="gallery">
+  <div class="section-heading">
+    <div>
+      <p class="eyebrow">A collection of moments</p>
+      <h2>Selected Work.</h2>
+    </div>
+    <p>01 — FOOTBALL PHOTOGRAPHY</p>
+  </div>
+
+  <div class="gallery">
+
+    <article class="photo">
+      <img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=1000" alt="Football match">
+      <div class="photo-info">
+        <h3>The Beautiful Game</h3>
+        <span>01 / ACTION</span>
+      </div>
+    </article>
+
+    <article class="photo">
+      <img src="https://images.unsplash.com/photo-1508098682722-e99c643e7f0b?w=1000" alt="Football stadium">
+      <div class="photo-info">
+        <h3>Matchday Atmosphere</h3>
+        <span>02 / STADIUM</span>
+      </div>
+    </article>
+
+    <article class="photo">
+      <img src="https://images.unsplash.com/photo-1517466787929-bc90951d0974?w=1000" alt="Football action">
+      <div class="photo-info">
+        <h3>In The Moment</h3>
+        <span>03 / ACTION</span>
+      </div>
+    </article>
+
+    <article class="photo">
+      <img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=1000" alt="Football field">
+      <div class="photo-info">
+        <h3>Under The Lights</h3>
+        <span>04 / ATMOSPHERE</span>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+</div>
+
+<div class="feature">
+  <div class="container feature-content">
+
+    <div class="feature-image">
+      <img src="https://images.unsplash.com/photo-1459865264687-595d652de67e?w=1000" alt="Football field">
+    </div>
+
+    <div class="feature-text">
+      <p class="eyebrow">The art of sports photography</p>
+      <h2>Every match has a story.</h2>
+
+      <p>
+        From the first whistle to the final moment,
+        football is filled with emotions worth remembering.
+      </p>
+
+      <p>
+        My goal is to capture more than just the action.
+        I want every photograph to tell a story.
+      </p>
+    </div>
+
+  </div>
+</div>
+
+<div class="container">
+
+<section id="about">
+  <div class="about-grid">
+
+    <div>
+      <p class="eyebrow">Behind the camera</p>
+      <h2>Hello,<br>I'm Alexandra.</h2>
+    </div>
+
+    <div>
+      <p>
+        Welcome to AthleticFrames, my personal sports
+        photography portfolio.
+      </p>
+
+      <p>
+        I'm Alexandra, a photography enthusiast with a
+        passion for football, sports and capturing
+        authentic moments.
+      </p>
+
+      <p>
+        Through my camera, I aim to preserve the
+        emotions, energy and stories that make every
+        match special.
+      </p>
+
+      <p>
+        This is where my passion meets my perspective.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+</div>
+
+<div class="quote">
+  <p>"Some moments last seconds.<br>Photographs make them last forever."</p>
+  <span>ATHLETICFRAMES BY ALEXANDRA</span>
+</div>
+
+<div class="container">
+
+<section id="contact" class="contact">
+  <p class="eyebrow">Let's connect</p>
+
+  <h2>Let's create<br><em>something memorable.</em></h2>
+
+  <p>
+    For photography collaborations, match coverage
+    and inquiries, feel free to get in touch.
+  </p>
+
+  <!-- Replace with your email address -->
+  <a class="contact-button"
+     href="mailto:your-email@example.com">
+     Get in touch →
+  </a>
+</section>
+
+<footer>
+  <span>© 2026 ATHLETICFRAMES BY ALEXANDRA</span>
+  <span>SPORTS PHOTOGRAPHY · FOOTBALL</span>
+  <a href="#home">BACK TO TOP ↑</a>
+</footer>
+
+</div>
+
+</body>
+</html>
